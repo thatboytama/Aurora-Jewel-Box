@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aurora Jewel Box offers rings, necklaces, earrings, and bracelets.">
+    <title>Aurora Jewel Box</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- The navigation links jump to sections on this same page. -->
+    <header id="home">
+        <h1>Aurora Jewel Box</h1>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a> |
+            <a href="#shop">Shop</a> |
+            <a href="#about">About</a> |
+            <a href="#signup">Sign up</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Welcome section with a jewelry image and a link to the collection. -->
+        <section>
+            <h2>Jewelry for every beautiful moment.</h2>
+            <p>Discover rings, necklaces, bracelets, and earrings made to shine.</p>
+            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                alt="Gold jewelry arranged in a jewelry box" width="800">
+            <p><a href="#shop">Shop the collection</a></p>
+        </section>
+
+        <!-- The shop section lists featured jewelry, pictures, and prices. -->
+        <section id="shop">
+            <h2>Featured jewelry</h2>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                    alt="Classic diamond ring" width="300">
+                <h3>Classic Diamond Ring</h3>
+                <p>$680</p>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                    alt="Golden pendant necklace" width="300">
+                <h3>Golden Pendant Necklace</h3>
+                <p>$240</p>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                    alt="Elegant gold earrings" width="300" loading="lazy">
+                <h3>Elegant Gold Earrings</h3>
+                <p>$190</p>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&amp;fit=crop&amp;w=700&amp;q=85"
+                    alt="Polished gold bracelet" width="300">
+                <h3>Polished Gold Bracelet</h3>
+                <p>$320</p>
+            </article>
+        </section>
+
+        <!-- The about section explains the store and shows its values. -->
+        <section id="about">
+            <h2>About Aurora Jewel Box</h2>
+            <h3>Jewelry that celebrates you.</h3>
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                alt="A collection of gold jewelry" width="800">
+            <p>Aurora Jewel Box is an independent jewelry store inspired by everyday beauty and unforgettable occasions.
+            </p>
+            <p>We select pieces for their finish, comfort, and timeless style.</p>
+
+            <h3>What we believe</h3>
+            <article>
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&amp;fit=crop&amp;w=500&amp;q=85"
+                    alt="Diamond ring representing craftsmanship" width="250">
+                <h4>Beautiful craftsmanship</h4>
+                <p>Our jewelry is chosen with detail and quality in mind.</p>
+            </article>
+            <article>
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&amp;fit=crop&amp;w=500&amp;q=85"
+                    alt="Gold necklace representing personal style" width="250">
+                <h4>Personal style</h4>
+                <p>Every piece should feel meaningful to the person wearing it.</p>
+            </article>
+            <article>
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&amp;fit=crop&amp;w=500&amp;q=85"
+                    alt="Gold earrings representing special moments" width="250">
+                <h4>Moments that shine</h4>
+                <p>We celebrate gifts, milestones, and everyday confidence.</p>
+            </article>
+            <p>Email us at <a href="mailto:hello@aurorajewelbox.com">hello@aurorajewelbox.com</a>.</p>
+        </section>
+
+        <!-- This HTML form collects details; a server is needed to create accounts. -->
+        <section id="signup">
+            <h2>Create your account</h2>
+            <p>Sign up to save favorites and receive jewelry updates.</p>
+            <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Jewelry display" width="700">
+
+            <form action="#" method="post">
+                <p>
+                    <label for="full-name">Full name:</label><br>
+                    <input id="full-name" name="full-name" type="text" autocomplete="name" required>
+                </p>
+                <p>
+                    <label for="email">Email address:</label><br>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="password">Password (at least 8 characters):</label><br>
+                    <input id="password" name="password" type="password" autocomplete="new-password" minlength="8"
+                        required>
+                </p>
+                <button type="submit">Create account</button>
+            </form>
+        </section>
+    </main>
+
+    <section id="payment">
+        <h2>Payment Method</h2>
+        <p>Complete your purchase by making a bank transfer to the account below.</p>
+
+        <article>
+            <h3>Bank Transfer</h3>
+
+            <p><strong>Bank Name:</strong> Avail Bank</p>
+
+            <p><strong>Account Name:</strong> Aurora Stores Ltd</p>
+
+            <p><strong>Account Number:</strong> 8102354467</p>
+
+            <button type="button"
+                onclick="navigator.clipboard.writeText('8102354467').then(() => alert('Account number copied!'))">
+                Copy Account Number
+            </button>
+
+            <p>After making your payment, please keep your transaction receipt for confirmation.</p>
+        </article>
+    </section>
+
+    <!-- Footer contains the store name and a short closing message. -->
+    <footer>
+        <p><a href="#home">Aurora Jewel Box</a></p>
+        <p>Timeless jewelry for every moment.</p>
+        <p>&copy; 2026 Aurora Jewel Box</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
